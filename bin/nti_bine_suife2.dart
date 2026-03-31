@@ -5,12 +5,13 @@ void main(List<String> arguments) {
   final nmbers = [5, 20];
 
   dynamic a = () => print("Hello");
-
+  // kj h
+  //
   int b = 10;
-
+  int x = 5;
   void Function() callback = () => print("Hello");
   //a.lowerCase();
-
+  /// This is a comment
   Runes emoji = Runes('\\u{1F600}');
 
   print(emoji);
