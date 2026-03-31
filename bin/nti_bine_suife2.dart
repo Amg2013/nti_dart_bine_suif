@@ -1,9 +1,6 @@
 import 'package:nti_bine_suife2/nti_bine_suife2.dart' as nti_bine_suife2;
 
 void main(List<String> arguments) {
-  //
-  // print('Hello world: ${nti_bine_suife2.calculate()}!');
-
   var numbers = [1, 2, 3, 4, 5];
   final nmbers = [5, 20];
 
